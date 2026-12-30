@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#16090e">
+    <meta name="description" content="Una historia especial dedicada a Rubi.">
+
+    <title>RUBI | Una historia especial ❤️</title>
+
+    <!-- Tipografías -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Fondo -->
+    <div class="background-glow"></div>
+    <div class="noise"></div>
+    <div id="particles"></div>
+
+    <!-- Música -->
+    <audio id="music" loop>
+        <source src="musica.mp3" type="audio/mpeg">
+    </audio>
+
+    <button class="music-button" id="musicButton" aria-label="Reproducir música">
+        <span id="musicIcon">♫</span>
+        <span id="musicText">MÚSICA</span>
+    </button>
+
+    <!-- Pantalla inicial -->
+    <main>
+
+        <section class="intro screen active" id="intro">
+
+            <div class="intro-content">
+
+                <span class="eyebrow">✦ UNA PEQUEÑA SORPRESA ✦</span>
+
+                <div class="heart-symbol">♡</div>
+
+                <h1>Para <span>Rubi</span></h1>
+
+                <p>
+                    Hay personas que llegan a nuestra vida
+                    y hacen que los pequeños momentos
+                    tengan un significado especial.
+                </p>
+
+                <div class="intro-line"></div>
+
+                <button class="main-button" id="startButton">
+                    <span>Descubrir mi sorpresa</span>
+                    <span class="button-arrow">→</span>
+                </button>
+
+                <span class="bottom-note">
+                    HECHO CON MUCHO CARIÑO
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <!-- Presentación -->
+        <section class="story screen" id="story">
+
+            <div class="story-content">
+
+                <span class="eyebrow">✦ ALGO QUE QUIERO DECIRTE ✦</span>
+
+                <h2>Hola, <span>Rubi...</span></h2>
+
+                <div class="story-divider">
+                    <span>♡</span>
+                </div>
+
+                <p class="story-text">
+                    A veces las palabras no son suficientes
+                    para expresar lo que sentimos.
+                    Por eso quise crear algo diferente,
+                    algo que puedas recordar.
+                </p>
+
+                <p class="story-text second-text">
+                    No es solamente una página...
+                    es un pequeño detalle preparado especialmente para ti.
+                </p>
+
+                <button class="main-button" id="letterButton">
+                    Leer algo especial <span>→</span>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- Carta -->
+        <section class="letter-section screen" id="letter">
+
+            <div class="letter-container">
+
+                <div class="letter-top">
+                    <span>UNA CARTA PARA TI</span>
+                    <span class="letter-heart">♥</span>
+                </div>
+
+                <h2>Querida <span>Rubi</span></h2>
+
+                <div class="letter-line"></div>
+
+                <div class="letter-body" id="letterBody">
+
+                    <p>
+                        Quería dedicarte estas palabras porque
+                        hay detalles que merecen ser expresados
+                        de una manera especial.
+                    </p>
+
+                    <p>
+                        No sé si alguna vez te has detenido a pensar
+                        lo bonita que puede ser la presencia de una persona
+                        en la vida de alguien.
+                    </p>
+
+                    <p>
+                        A veces una sonrisa, una conversación
+                        o un pequeño momento pueden convertirse
+                        en recuerdos que guardamos con mucho cariño.
+                    </p>
+
+                    <p>
+                        Por eso quiero que sepas que eres alguien
+                        especial y que mereces cosas bonitas,
+                        momentos inolvidables y muchas razones para sonreír.
+                    </p>
+
+                    <p>
+                        Nunca olvides lo valiosa que eres
+                        y que siempre hay algo maravilloso
+                        esperando por ti.
+                    </p>
+
+                    <p class="letter-ending">
+                        Con mucho cariño,
+                        <br>
+                        <span>Alguien que quiso sorprenderte. ♡</span>
+                    </p>
+
+                </div>
+
+                <div class="letter-footer">
+                    <span>CON CARIÑO</span>
+                    <span>♡ RUBI ♡</span>
+                </div>
+
+                <button class="main-button final-button" id="finalButton">
+                    Tengo algo más para ti <span>→</span>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- Final sorpresa -->
+        <section class="final-screen screen" id="final">
+
+            <div class="final-content">
+
+                <div class="final-rose">🌹</div>
+
+                <span class="eyebrow">✦ Y ANTES DE TERMINAR... ✦</span>
+
+                <h2>Rubi, nunca dejes de <span>brillar.</span></h2>
+
+                <div class="final-divider">♡</div>
+
+                <p>
+                    Porque el mundo necesita más personas
+                    que tengan esa luz tan bonita.
+                </p>
+
+                <p class="final-message">
+                    Esta pequeña sorpresa termina aquí,
+                    pero el cariño con el que fue creada
+                    permanece en cada detalle.
+                </p>
+
+                <h3>Con cariño, para ti.</h3>
+
+                <div class="final-signature">Rubi ♡</div>
+
+                <button class="restart-button" id="restartButton">
+                    ↻ Volver a comenzar
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
